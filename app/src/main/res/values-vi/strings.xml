@@ -1,2 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>
+    <string name="plugin_description">Thêm OpenWeatherMap làm nhà cung cấp thông tin thời tiết</string>
+    <string name="plugin_state_setup_required">Hãy thêm khóa API OpenWeatherMap để sử dụng plugin này.</string>
+    <string name="app_name">Plugin Kvaesitso cho OpenWeatherMap</string>
+    <string name="plugin_package_name">Tích hợp OpenWeatherMap</string>
+    <string name="plugin_name">OpenWeatherMap</string>
+    <string name="input_api_key">Khóa API</string>
+</resources>
