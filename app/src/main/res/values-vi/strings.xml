@@ -6,4 +6,5 @@
     <string name="plugin_package_name">Tích hợp OpenWeatherMap</string>
     <string name="plugin_name">OpenWeatherMap</string>
     <string name="input_api_key">Khóa API</string>
+    <string name="api_key_save_button">Lưu</string>
 </resources>
