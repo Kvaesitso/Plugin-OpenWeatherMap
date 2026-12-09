@@ -1,3 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name">Doplnok Kvaesitso pre OpenWeatherMap</string>
+    <string name="plugin_package_name">Integrácia OpenWeatherMap</string>
+    <string name="plugin_name">OpenWeatherMap</string>
+    <string name="plugin_description">Pridá OpenWeatherMap ako poskytovateľa počasia</string>
+    <string name="plugin_state_setup_required">Na použitie tohto doplnku pridajte API kľúč služby OpenWeatherMap.</string>
+    <string name="input_api_key">API kľúč</string>
+    <string name="api_key_save_button">Uložiť</string>
+    <string name="api_key_state_saved">API kľúč bol úspešne aktualizovaný.</string>
+    <string name="api_key_state_invalid">Poskytnutý API kľúč nie je platný.</string>
+    <string name="api_key_state_error">Vyskytla sa chyba, skontrolujte prosím pripojenie k sieti.</string>
+    <string name="setup_step_n">Krok %1$d</string>
+    <string name="instruction_register">Zaregistrujte sa na %1$s na získanie API kľúča:</string>
+    <string name="instruction_enter_key">Vložte API kľúč nižšie:</string>
+    <string name="note_api_key">Upozorňujeme, že aktivácia vášho kľúča môže trvať až 2 hodiny.</string>
 </resources>
